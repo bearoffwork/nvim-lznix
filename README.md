@@ -104,7 +104,7 @@ export NVIM_APPNAME=nvim-lznix
 
 Skip above if you want to use default `~/.config/nvim`.
 ```bash
-git clone https://github.com/bearoffwork/nvim-nix-lzn ~/.config/"${NVIM_APPNAME:-nvim}"
+git clone https://github.com/bearoffwork/nvim-lznix ~/.config/"${NVIM_APPNAME:-nvim}"
 
 cd ~/.config/"${NVIM_APPNAME:-nvim}"
 # install plugins
