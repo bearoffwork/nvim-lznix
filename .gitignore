@@ -1,0 +1,10 @@
+# IDEs
+/.idea
+/.vscode
+
+# nix-direnv
+.direnv
+.envrc
+
+# nix flake vim plugins install dir
+pack
