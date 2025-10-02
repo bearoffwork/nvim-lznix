@@ -77,7 +77,6 @@ programs.neovim = {
 };
 
 home.packages = with pkgs; [
-  neovim
   just # optional
   ripgrep
   fzf
@@ -107,7 +106,7 @@ Skip above if you want to use default `~/.config/nvim`.
 ```bash
 git clone https://github.com/bearoffwork/nvim-nix-lzn ~/.config/"${NVIM_APPNAME:-nvim}"
 
-cd "${NVIM_APPNAME:-nvim}"
+cd ~/.config/"${NVIM_APPNAME:-nvim}"
 # install plugins
 nix build . -o pack
 # or if you have just installed
