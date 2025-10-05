@@ -13,25 +13,21 @@
         pkgs = nixpkgsFor.${system};
 
         startPlugins = with pkgs.vimPlugins; [
-          nvim-treesitter
           lz-n
           plenary-nvim
           tokyonight-nvim
           catppuccin-nvim
-
-          # neo-tree-nvim
-          # nui-nvim # neotree
-          # nvim-web-devicons # neotree
+          todo-comments-nvim
         ];
 
         optPlugins = with pkgs.vimPlugins; [
-          telescope-nvim
-          oil-nvim
+          blink-cmp
+          conform-nvim
+          lazydev-nvim
           mini-nvim
           nvim-lspconfig
-          blink-cmp
-          lazydev-nvim
-          conform-nvim
+          oil-nvim
+          telescope-nvim
         ];
 
         mkPluginMap = plugins:
